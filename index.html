@@ -119,7 +119,7 @@ input[type=range]{accent-color:#E2583A}
 <h1 style="margin:0;font-size:clamp(48px,7.2vw,104px);line-height:.92;letter-spacing:-.045em;font-weight:700;text-wrap:balance">Comida rica para los que <span style="color:#E2583A">te esperan en la puerta.</span></h1>
 <p style="margin:0;font-size:clamp(17px,1.4vw,20px);line-height:1.5;max-width:520px;color:#4A5249;text-wrap:pretty">Alimento balanceado de las mejores marcas para perros y gatos. Somos 100% online en Córdoba capital: pedís hoy y te lo llevamos mañana, hasta tu casa.</p>
 <div style="display:flex;gap:12px;flex-wrap:wrap">
-<a href="#productos" style="display:inline-flex;align-items:center;gap:10px;background:#E2583A;color:#FBF8F2;padding:17px 26px;border-radius:999px;font-weight:600;font-size:16px;white-space:nowrap;transition:background .2s,transform .2s" style-hover="background:#C9452A;color:#FBF8F2;transform:translateY(-2px)">Ver productos y precios <span>→</span></a>
+<a href="#productos" style="display:inline-flex;align-items:center;gap:10px;background:#C9452A;color:#FBF8F2;padding:17px 26px;border-radius:999px;font-weight:600;font-size:16px;white-space:nowrap;transition:background .2s,transform .2s" style-hover="background:#A8341C;color:#FBF8F2;transform:translateY(-2px)">Ver productos y precios <span>→</span></a>
 <a href="{{ waLink }}" target="_blank" style="display:inline-flex;align-items:center;gap:10px;border:1.5px solid #1C2620;padding:16px 24px;border-radius:999px;font-weight:600;font-size:16px;white-space:nowrap;transition:background .2s,color .2s" style-hover="background:#1C2620;color:#F5EFE4">Pedir por WhatsApp</a>
 </div>
 <div class="heroFeatures" style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding-top:18px;border-top:1px solid rgba(28,38,32,.14);font-size:14px;color:#4A5249"><strong style="color:#1C2620">Envío en 24 h</strong>·<strong style="color:#1C2620">Pagás como quieras</strong></div>
@@ -220,7 +220,7 @@ input[type=range]{accent-color:#E2583A}
 <span style="position:absolute;top:12px;left:12px;background:#F2C45A;color:#1C2620;border-radius:999px;padding:6px 11px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;pointer-events:none">{{ p.tag }}</span>
 </sc-if>
 <sc-if value="{{ p.off }}">
-<span style="position:absolute;top:12px;right:12px;background:#E2583A;color:#FBF8F2;border-radius:999px;padding:6px 11px;font-size:11px;pointer-events:none">{{ p.off }}</span>
+<span style="position:absolute;top:12px;right:12px;background:#C9452A;color:#FBF8F2;border-radius:999px;padding:6px 11px;font-size:11px;pointer-events:none">{{ p.off }}</span>
 </sc-if>
 </div>
 <div style="padding:0 6px;display:flex;flex-direction:column;gap:6px">
@@ -241,7 +241,7 @@ input[type=range]{accent-color:#E2583A}
 <span style="font-size:26px;font-weight:700;letter-spacing:-.03em">{{ p.priceFmt }}</span>
 <sc-if value="{{ p.perKgFmt }}"><span style="font-size:12px;color:#5B6359">{{ p.perKgFmt }}</span></sc-if>
 </div>
-<sc-if value="{{ p.inStock }}"><button onClick="{{ p.add }}" style="border:0;background:#E2583A;color:#FBF8F2;border-radius:999px;padding:12px 16px;font-size:14px;font-weight:600;transition:background .2s" style-hover="background:#C9452A">Agregar +</button></sc-if>
+<sc-if value="{{ p.inStock }}"><button onClick="{{ p.add }}" style="border:0;background:#C9452A;color:#FBF8F2;border-radius:999px;padding:12px 16px;font-size:14px;font-weight:600;transition:background .2s" style-hover="background:#A8341C">Agregar +</button></sc-if>
 <sc-if value="{{ p.outOfStock }}"><span style="border:1.5px solid rgba(28,38,32,.2);color:#5B6359;border-radius:999px;padding:12px 16px;font-size:13px;font-weight:600;white-space:nowrap">Sin stock</span></sc-if>
 </div>
 </article>
@@ -308,7 +308,7 @@ input[type=range]{accent-color:#E2583A}
 <span style="position:absolute;top:12px;left:12px;background:#F2C45A;color:#1C2620;border-radius:999px;padding:6px 11px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;pointer-events:none">{{ p.tag }}</span>
 </sc-if>
 <sc-if value="{{ p.off }}">
-<span style="position:absolute;top:12px;right:12px;background:#E2583A;color:#FBF8F2;border-radius:999px;padding:6px 11px;font-size:11px;pointer-events:none">{{ p.off }}</span>
+<span style="position:absolute;top:12px;right:12px;background:#C9452A;color:#FBF8F2;border-radius:999px;padding:6px 11px;font-size:11px;pointer-events:none">{{ p.off }}</span>
 </sc-if>
 </div>
 <div style="padding:0 6px;display:flex;flex-direction:column;gap:6px">
@@ -329,7 +329,7 @@ input[type=range]{accent-color:#E2583A}
 <span style="font-size:24px;font-weight:700;letter-spacing:-.03em">{{ p.priceFmt }}</span>
 <sc-if value="{{ p.perKgFmt }}"><span style="font-size:12px;color:#5B6359">{{ p.perKgFmt }}</span></sc-if>
 </div>
-<sc-if value="{{ p.inStock }}"><button onClick="{{ p.add }}" style="border:0;background:#E2583A;color:#FBF8F2;border-radius:999px;padding:12px 16px;font-size:14px;font-weight:600;transition:background .2s" style-hover="background:#C9452A">Agregar +</button></sc-if>
+<sc-if value="{{ p.inStock }}"><button onClick="{{ p.add }}" style="border:0;background:#C9452A;color:#FBF8F2;border-radius:999px;padding:12px 16px;font-size:14px;font-weight:600;transition:background .2s" style-hover="background:#A8341C">Agregar +</button></sc-if>
 <sc-if value="{{ p.outOfStock }}"><span style="border:1.5px solid rgba(28,38,32,.2);color:#5B6359;border-radius:999px;padding:12px 16px;font-size:13px;font-weight:600;white-space:nowrap">Sin stock</span></sc-if>
 </div>
 </article>
@@ -412,7 +412,7 @@ input[type=range]{accent-color:#E2583A}
 </div>
 <p style="margin:0;font-size:16px;line-height:1.55;color:#DCE6DF;padding-top:22px;border-top:1px solid rgba(245,239,228,.2)">{{ zone.note }}</p>
 <div style="height:200px;border-radius:18px;overflow:hidden;background:#2F6149">
-<image-slot id="envios-moto" shape="rect" placeholder="Foto: repartidor / camioneta Homer"></image-slot>
+<image-slot id="envios-moto" shape="rect" src="homer-camioneta.jpeg" placeholder="Foto: repartidor / camioneta Homer"></image-slot>
 </div>
 </div>
 </div>
@@ -452,7 +452,7 @@ input[type=range]{accent-color:#E2583A}
 </div>
 <div style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap">
 <span style="font-size:15px;color:#4A5249">Gasto mensual estimado: <strong style="color:#1C2620;font-size:18px">{{ calc.price }}</strong></span>
-<a href="{{ waCalc }}" target="_blank" style="background:#E2583A;color:#FBF8F2;padding:13px 20px;border-radius:999px;font-weight:600;font-size:15px" style-hover="background:#C9452A;color:#FBF8F2">Pedir por WhatsApp →</a>
+<a href="{{ waCalc }}" target="_blank" style="background:#C9452A;color:#FBF8F2;padding:13px 20px;border-radius:999px;font-weight:600;font-size:15px" style-hover="background:#A8341C;color:#FBF8F2">Pedir por WhatsApp →</a>
 </div>
 </div>
 </div>
@@ -473,7 +473,7 @@ input[type=range]{accent-color:#E2583A}
 <div style="display:flex;transition:transform .9s cubic-bezier(.7,0,.2,1);transform:translateX({{ tOffset }})">
 <sc-for list="{{ testimonials }}" as="q" hint-placeholder-count="1">
 <figure style="flex:0 0 100%;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(24px,4vw,64px);align-items:center">
-<span style="grid-column:span 2;color:#F2C45A;font-size:18px;letter-spacing:3px">{{ q.stars }}</span>
+<span style="grid-column:span 2;color:#7D5C18;font-size:18px;letter-spacing:3px">{{ q.stars }}</span>
 <blockquote style="margin:0;font-weight:700;font-size:clamp(28px,3.6vw,48px);line-height:1.1;letter-spacing:-.025em;grid-column:span 2;text-wrap:pretty">“{{ q.text }}”</blockquote>
 <figcaption style="display:flex;align-items:center;gap:16px">
 <sc-if value="{{ q.hasPhoto }}"><div style="width:84px;height:84px;flex:none;border-radius:50%;overflow:hidden;background:#E8DFCE"><image-slot id="{{ q.slot }}" shape="circle" placeholder="foto"></image-slot></div></sc-if>
@@ -532,8 +532,8 @@ input[type=range]{accent-color:#E2583A}
 <sc-if value="{{ rs.idle }}"><button onClick="{{ rs.pick }}" aria-label="Puntaje {{ rs.n }}" style="border:0;background:transparent;padding:2px;font-size:24px;line-height:1;cursor:pointer;color:#5B6359">☆</button></sc-if>
 </sc-for>
 </div>
-<sc-if value="{{ revError }}"><div style="font-size:13px;color:#E2583A">{{ revError }}</div></sc-if>
-<div><button onClick="{{ submitReview }}" style="border:0;background:#E2583A;color:#FBF8F2;border-radius:999px;padding:15px 24px;font-weight:600;font-size:15px" style-hover="background:#C9452A;color:#FBF8F2">{{ submitLabel }}</button></div>
+<sc-if value="{{ revError }}"><div style="font-size:13px;color:#C9452A">{{ revError }}</div></sc-if>
+<div><button onClick="{{ submitReview }}" style="border:0;background:#C9452A;color:#FBF8F2;border-radius:999px;padding:15px 24px;font-weight:600;font-size:15px" style-hover="background:#A8341C;color:#FBF8F2">{{ submitLabel }}</button></div>
 </div>
 </section>
 
@@ -690,7 +690,7 @@ input[type=range]{accent-color:#E2583A}
 </sc-for>
 </div>
 <textarea value="{{ ckNotes }}" onChange="{{ setCkNotes }}" placeholder="Notas (opcional)" rows="2" style="border:1.5px solid rgba(28,38,32,.18);border-radius:12px;padding:12px 14px;font-size:15px;font-family:inherit;resize:vertical;background:#FFFFFF"></textarea>
-<sc-if value="{{ ckError }}"><div style="font-size:13px;color:#C9452A;background:#FCE7E1;border-radius:10px;padding:10px 12px">{{ ckError }}</div></sc-if>
+<sc-if value="{{ ckError }}"><div style="font-size:13px;color:#A8341C;background:#FCE7E1;border-radius:10px;padding:10px 12px">{{ ckError }}</div></sc-if>
 </div>
 </sc-if>
 <div style="display:flex;justify-content:space-between;font-size:15px;color:#4A5249"><span>Subtotal</span><span>{{ subtotalFmt }}</span></div>
@@ -698,7 +698,7 @@ input[type=range]{accent-color:#E2583A}
 <sc-if value="{{ shipQuote }}"><div style="font-size:13px;color:#8A6A1F;background:#FBF1D6;border-radius:10px;padding:10px 12px">El costo de envío a tu zona se cotiza por WhatsApp según peso y destino, no está incluido en el total.</div></sc-if>
 <sc-if value="{{ freeHint }}"><div style="font-size:13px;color:#24513C;background:#E1EBE3;border-radius:10px;padding:10px 12px">{{ freeHint }}</div></sc-if>
 <div style="display:flex;justify-content:space-between;align-items:baseline;padding-top:8px"><span style="font-size:17px;font-weight:600">{{ totalLabel }}</span><span style="font-size:30px;font-weight:700;letter-spacing:-.03em">{{ totalFmt }}</span></div>
-<button onClick="{{ finalizeOrder }}" style="text-align:center;background:#E2583A;color:#FBF8F2;padding:17px;border-radius:999px;font-weight:600;font-size:16px;border:0;font-family:inherit;cursor:pointer" style-hover="background:#C9452A;color:#FBF8F2">{{ finalizeLabel }}</button>
+<button onClick="{{ finalizeOrder }}" style="text-align:center;background:#C9452A;color:#FBF8F2;padding:17px;border-radius:999px;font-weight:600;font-size:16px;border:0;font-family:inherit;cursor:pointer" style-hover="background:#A8341C;color:#FBF8F2">{{ finalizeLabel }}</button>
 </div>
 </aside>
 </sc-if>
@@ -735,7 +735,7 @@ input[type=range]{accent-color:#E2583A}
 </div>
 <div style="display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;border-top:1px solid rgba(28,38,32,.14)">
 <span style="font-size:32px;font-weight:700;letter-spacing:-.03em">{{ detail.priceFmt }}</span>
-<sc-if value="{{ detail.inStock }}"><button onClick="{{ detail.add }}" style="border:0;background:#E2583A;color:#FBF8F2;border-radius:999px;padding:16px 28px;font-weight:600;font-size:16px;cursor:pointer" style-hover="background:#C9452A">Agregar al carrito</button></sc-if>
+<sc-if value="{{ detail.inStock }}"><button onClick="{{ detail.add }}" style="border:0;background:#C9452A;color:#FBF8F2;border-radius:999px;padding:16px 28px;font-weight:600;font-size:16px;cursor:pointer" style-hover="background:#A8341C">Agregar al carrito</button></sc-if>
 <sc-if value="{{ detail.outOfStock }}"><span style="border:1.5px solid rgba(28,38,32,.2);color:#5B6359;border-radius:999px;padding:16px 28px;font-weight:600;font-size:16px">Sin stock</span></sc-if>
 </div>
 </div>
