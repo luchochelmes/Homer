@@ -1036,12 +1036,14 @@ class Component extends DCLogic {
       if (/\badult\b|adulto/.test(blob)) parts.push('adulto adult');
       return norm(parts.join(' '));
     };
-    const brandList = [...new Set(s.products.map(p => p.brand))].sort();
+    const brandByKey = new Map();
+    s.products.forEach(p => { const k = p.brand.toLowerCase(); if (!brandByKey.has(k)) brandByKey.set(k, p.brand); });
+    const brandList = [...brandByKey.values()].sort((a, b) => a.localeCompare(b));
     const brandTabs = pick([['todos', 'Todas las marcas'], ...brandList.map(b => [b, b])], s.brandFilter, brandFilter => this.setState({ brandFilter }));
     const productsInCat = s.products
       .filter(p => s.cat === 'todos' || p.cat === s.cat)
       .filter(p => !showBreedSizes || s.sizeFilter === 'todos' || p.breed_size === s.sizeFilter)
-      .filter(p => s.brandFilter === 'todos' || p.brand === s.brandFilter)
+      .filter(p => s.brandFilter === 'todos' || p.brand.toLowerCase() === s.brandFilter.toLowerCase())
       .filter(p => {
         if (!searchTokens.length) return true;
         const hay = productHaystack(p);
@@ -1142,7 +1144,7 @@ class Component extends DCLogic {
       showBar: this.props.showAnnouncement ?? true,
       scheduleStatus: this.statusText(),
       barItems: [0, 1].flatMap(() => ['Envío gratis desde ' + fmt(s.freeThreshold) + ' en Córdoba capital', 'Pedís hoy, lo tenés mañana en Córdoba capital', 'Hasta 3 cuotas sin interés', 'Atención por WhatsApp']),
-      brandsLoop: [0, 1].flatMap(() => [...new Set(s.products.map(p => p.brand))].sort()),
+      brandsLoop: [0, 1].flatMap(() => brandList),
       cartCount, openCart: () => this.setState({ cartOpen: true, mobileMenuOpen: false }), closeCart: () => this.setState({ cartOpen: false }),
       mobileMenuOpen: s.mobileMenuOpen, menuIcon: s.mobileMenuOpen ? '✕' : '☰',
       toggleMobileMenu: () => this.toggleMobileMenu(), closeMobileMenu: () => this.closeMobileMenu(),
