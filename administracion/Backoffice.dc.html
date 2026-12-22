@@ -702,6 +702,9 @@ class Component extends DCLogic {
     this.sb.from('products').delete().eq('id', id).then(({ error }) => {
       this.flashSaved(error);
       if (error && removed) this.setState(s => ({ products: [removed, ...s.products] }));
+    }).catch(e => {
+      this.flashSaved(e);
+      if (removed) this.setState(s => ({ products: [removed, ...s.products] }));
     });
   }
   removeProductConfirm(id) { if (window.confirm('Esto borra el producto para siempre y no se puede deshacer. ¿Continuar?')) this.removeProduct(id); }
@@ -757,6 +760,9 @@ class Component extends DCLogic {
     this.sb.from('products').insert(product).then(({ error }) => {
       this.flashSaved(error);
       if (error) this.setState(s => ({ products: s.products.filter(p => p.id !== id) }));
+    }).catch(e => {
+      this.flashSaved(e);
+      this.setState(s => ({ products: s.products.filter(p => p.id !== id) }));
     });
   }
 
