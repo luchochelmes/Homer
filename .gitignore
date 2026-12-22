@@ -5,3 +5,6 @@ administracion/server.log
 administracion/.image-slots.state.json
 .claude/
 catalogo-alimentos-mascotas.csv
+
+.vercel
+.env*
