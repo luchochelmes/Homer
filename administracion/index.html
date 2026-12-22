@@ -740,9 +740,12 @@ class Component extends DCLogic {
   addProduct() {
     const { npBrand, npName, npPrice, npStock, npCat } = this.state;
     if (!npBrand.trim() || !npName.trim()) return;
-    const id = (npBrand + '-' + npName).toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0, 24) + '-' + Date.now().toString(36).slice(-4);
+    const typedBrand = npBrand.trim().replace(/\s+/g, ' ');
+    const existingBrand = this.state.products.find(p => p.brand.toLowerCase() === typedBrand.toLowerCase());
+    const brand = existingBrand ? existingBrand.brand : typedBrand.replace(/\w\S*/g, w => w.charAt(0).toUpperCase() + w.slice(1).toLowerCase());
+    const id = (brand + '-' + npName).toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0, 24) + '-' + Date.now().toString(36).slice(-4);
     const price = Number(npPrice) || 0;
-    const product = { id, brand: npBrand.trim(), name: npName.trim(), cat: npCat, desc: '', tag: null, sizes: [['Único', price, null]], price, stock: Number(npStock) || 0, active: true };
+    const product = { id, brand, name: npName.trim(), cat: npCat, desc: '', tag: null, sizes: [['Único', price, null]], price, stock: Number(npStock) || 0, active: true };
     this.setState(s => ({ products: [product, ...s.products], npBrand: '', npName: '', npPrice: '', npStock: '', showAddForm: false }));
     this.sb.from('products').insert(product).then(({ error }) => {
       this.flashSaved(error);
